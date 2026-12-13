@@ -1,0 +1,685 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f3f4f6;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 48px 16px;
+    color: #000;
+}
+
+.container {
+    max-width: 512px;
+    margin: 0 auto;
+}
+
+/* Judul */
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.header h1 {
+    font-size: 36px;
+    margin: 0;
+    font-weight: bold;
+}
+
+.header p {
+    margin-top: 16px;
+    font-size: 18px;
+    color: #1f2937;
+}
+
+/* Kartu info */
+.info-card {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 32px 24px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.icon {
+    font-size: 48px;
+    margin-bottom: 12px;
+}
+
+.info-card h2 {
+    font-size: 18px;
+    margin: 0;
+    font-weight: bold;
+}
+
+/* Form */
+.form-card {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 32px;
+}
+
+label {
+    display: block;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+input,
+select {
+    width: 100%;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    background-color: white;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #f59e0b;
+    box-shadow: 0 0 0 2px #fbbf24;
+}
+
+input:hover,
+select:hover {
+    border-color: #9ca3af;
+}
+
+/* Input tarif */
+.price-input {
+    display: flex;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+
+.price-input span {
+    padding: 12px 16px;
+    background-color: #f9fafb;
+    color: #4b5563;
+    border-right: 1px solid #d1d5db;
+}
+
+.price-input input {
+    border: none;
+    border-radius: 0;
+    margin: 0;
+}
+
+.price-input input:focus {
+    box-shadow: none;
+}
+
+/* Tombol form */
+button {
+    width: 100%;
+    background-color: #000;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #1f2937;
+}
+
+/* Halaman daftar */
+.display-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.table-card {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 32px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+th {
+    background-color: #f9fafb;
+    font-weight: 600;
+    color: #000;
+}
+
+td {
+    color: #4b5563;
+}
+
+tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+/* Tombol kembali ke form */
+.back-button {
+    display: block;
+    margin-top: 25px;
+    padding: 12px;
+    background-color: #000;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+}
+
+.back-button:hover {
+    background-color: #1f2937;
+}
+
+/* Tombol Edit dan Delete */
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.action-buttons form {
+    margin: 0;
+    width: auto;
+}
+
+.action-buttons .btn-edit {
+    display: inline-block;
+    background-color: #f59e0b;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: normal;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.action-buttons .btn-delete {
+    display: inline-block;
+    width: auto;
+    background-color: #dc2626;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: normal;
+    font-family: Arial, sans-serif;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.action-buttons .btn-edit:hover {
+    background-color: #d97706;
+}
+
+.action-buttons .btn-delete:hover {
+    background-color: #b91c1c;
+}
+
+/* ===== RESET supaya navbar full lebar ===== */
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* jarak antara navbar dan konten */
+.display-container {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    width: 100%;
+    background: #000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+    height: 64px;
+    display: grid;
+    grid-template-columns: auto 1fr auto;  /* kiri | tengah | kanan */
+    align-items: center;
+    gap: 24px;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.navbar-menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+}
+
+.navbar-menu a {
+    display: block;
+    padding: 8px 16px;
+    border-radius: 999px;
+    color: #9ca3af;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: background 0.2s, color 0.2s;
+}
+
+.navbar-menu a:hover {
+    color: #fff;
+    background: #1f2937;
+}
+
+.navbar-menu a.active {
+    background: #fff;
+    color: #000;
+    font-weight: 600;
+}
+
+.navbar-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.navbar-user form {
+    margin: 0;
+}
+
+.user-name {
+    color: #d1d5db;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.btn-logout {
+    padding: 8px 18px;
+    border: 1px solid #ef4444;
+    border-radius: 999px;
+    background: transparent;
+    color: #ef4444;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.btn-logout:hover {
+    background: #ef4444;
+    color: #fff;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+    .navbar-container {
+        height: auto;
+        padding: 12px 20px;
+        grid-template-columns: 1fr auto;
+    }
+
+    .navbar-menu {
+        grid-column: 1 / -1;   /* menu turun ke baris kedua */
+        justify-content: flex-start;
+        overflow-x: auto;
+    }
+}
+
+/* ===== HEADER TABEL + TOMBOL TAMBAH ===== */
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.table-header h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.table-header p {
+    margin: 4px 0 0;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.btn-tambah {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #000;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.btn-tambah:hover {
+    background: #1f2937;
+}
+
+.btn-tambah:active {
+    transform: scale(0.97);
+}
+
+/* ===== HALAMAN FORM (CREATE / EDIT) ===== */
+.form-wrapper {
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.form-wrapper .form-card {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.form-page-header {
+    margin-bottom: 16px;
+    padding: 0 4px;
+}
+
+.link-back {
+    color: #6b7280;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.link-back:hover {
+    color: #000;
+}
+
+.form-page-header h3 {
+    margin: 8px 0 4px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.form-page-header p {
+    margin: 0;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+/* Kategori & Kondisi sebaris */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.form-row > div {
+    min-width: 0;
+}
+
+/* Kotak error */
+.alert-error {
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #b91c1c;
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.alert-error ul {
+    margin: 6px 0 0;
+    padding-left: 18px;
+}
+
+/* Tombol Batal & Simpan */
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid #e5e7eb;
+}
+
+.form-actions .btn-batal {
+    padding: 10px 20px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background: #fff;
+    color: #374151;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.form-actions .btn-batal:hover {
+    background: #f3f4f6;
+}
+
+.form-actions .btn-simpan {
+    width: auto;
+    margin: 0;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 8px;
+    background: #000;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.form-actions .btn-simpan:hover {
+    background: #1f2937;
+}
+
+/* Layar kecil */
+@media (max-width: 600px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .form-actions > * {
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+    }
+}
+
+/* ===== TAMBAHAN UNTUK MODUL A, C, D ===== */
+
+/* Textarea (alamat customer) */
+textarea {
+    width: 100%;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    margin-bottom: 8px;
+    background-color: #fff;
+    resize: vertical;
+    min-height: 96px;
+}
+
+textarea:hover {
+    border-color: #9ca3af;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #f59e0b;
+    box-shadow: 0 0 0 2px #fbbf24;
+}
+
+.label-optional {
+    font-weight: normal;
+    font-size: 13px;
+    color: #9ca3af;
+}
+
+/* Input dengan satuan di kanan (m, tahun) */
+.price-input.suffix span {
+    border-right: none;
+    border-left: 1px solid #d1d5db;
+    white-space: nowrap;
+}
+
+.form-row .price-input {
+    margin-bottom: 20px;
+}
+
+/* Badge status / level member */
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.badge-green  { background: #dcfce7; color: #166534; }
+.badge-yellow { background: #fef3c7; color: #92400e; }
+.badge-red    { background: #fee2e2; color: #991b1b; }
+.badge-purple { background: #ede9fe; color: #5b21b6; }
+.badge-gray   { background: #f3f4f6; color: #374151; }
+
+/* ===== CUSTOMER TABLE ===== */
+
+.customer-container {
+    max-width: 1400px;
+    width: 95%;
+}
+
+.customer-container .table-card {
+    padding: 24px;
+}
+
+.customer-container table {
+    width: 100%;
+    table-layout: auto;
+}
+
+.customer-container th,
+.customer-container td {
+    padding: 12px 10px;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.customer-container .action-buttons {
+    display: flex;
+    gap: 6px;
+}
+
+.customer-container .btn-edit,
+.customer-container .btn-delete {
+    font-size: 14px;
+    padding: 8px 10px;
+}
+/* ===== LOGIN & REGISTER ===== */
+
+.auth-container {
+    max-width: 460px;
+    margin: 0 auto;
+    padding: 60px 16px 40px;
+}
+
+.auth-container .header {
+    margin-bottom: 32px;
+}
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.auth-header h2 {
+    font-size: 26px;
+    margin: 0 0 8px;
+    font-weight: 700;
+}
+
+.auth-header p {
+    color: #6b7280;
+    font-size: 14px;
+    margin: 0;
+}
+
+.auth-footer {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.auth-footer a {
+    color: #000;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-footer a:hover {
+    text-decoration: underline;
+}
+
+.auth-container .alert-success {
+    background-color: #dcfce7;
+    border: 1px solid #bbf7d0;
+    color: #166534;
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
