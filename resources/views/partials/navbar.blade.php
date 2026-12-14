@@ -8,15 +8,17 @@
 
         <ul class="navbar-menu">
             <li>
-                <a href="#" onclick="return false;">
-                    Lapangan & Area
-                </a>
+                <a href="{{ Route::has('lapangan.index') ? route('lapangan.index') : '#' }}"
+   class="{{ request()->routeIs('lapangan.*') ? 'active' : '' }}">
+    Lapangan & Area
+</a>
             </li>
 
             <li>
-                <a href="#" onclick="return false;">
-                    Sewa Alat
-                </a>
+                <a href="{{ Route::has('alat-olahraga.index') ? route('alat-olahraga.index') : '#' }}"
+   class="{{ request()->routeIs('alat-olahraga.*') ? 'active' : '' }}">
+    Sewa Alat
+</a>
             </li>
 
             <li>
@@ -26,11 +28,7 @@
                 </a>
             </li>
 
-            <li>
-                <a href="#" onclick="return false;">
-                    Instruktur & Pelatih
-                </a>
-            </li>
+            
         </ul>
 
         <div class="navbar-user">

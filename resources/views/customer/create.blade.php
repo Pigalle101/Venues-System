@@ -1,15 +1,8 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tambah Customer</title>
-    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
-</head>
+@extends('layouts.app')
 
-<body>
+@section('title', 'Customer & Member')
 
-    @include('partials.navbar')
+@section('content')
 
     <div class="display-container">
 
@@ -117,5 +110,4 @@
 
     </div>
 
-</body>
-</html>
+@endsection

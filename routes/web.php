@@ -51,8 +51,14 @@ Route::middleware('auth')->group(function () {
         Route::delete('/customer/{customer}', [CustomerController::class, 'destroy'])
             ->name('customer.destroy');
     });
+    // API Customer (sekarang wajib login)
+    Route::get('/api/customers', function () {
+        return \App\Models\Customer::all();
+    });
+
+    // Route modul A dan B (otomatis ada di dalam auth)
+    require __DIR__ . '/modul-a.php';
+    require __DIR__ . '/modul-b.php';
+
 });
 
-Route::get('/api/customers', function () {
-    return \App\Models\Customer::all();
-});
