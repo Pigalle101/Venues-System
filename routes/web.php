@@ -62,3 +62,7 @@ Route::middleware('auth')->group(function () {
 
 });
 
+// Endpoint API untuk praktikum deployment (tanpa login)
+Route::get('/api/alat-olahraga', function () {
+    return \App\Models\AlatOlahraga::all();
+});
